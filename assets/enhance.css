@@ -1,0 +1,159 @@
+/* Visual layer. Layout geometry stays in the original stylesheet. */
+
+#root {
+  position: relative;
+  z-index: 2;
+}
+
+#hero-depth {
+  position: fixed;
+  z-index: 1;
+  display: none;
+  width: 200px;
+  height: 200px;
+  pointer-events: none;
+}
+
+@media (min-width: 1024px) {
+  body[data-depth="on"] #hero-depth {
+    display: block;
+  }
+}
+
+#home:before,
+#skills:after,
+#portfolio:after,
+#offers:after,
+#reviews:after,
+.error-404:before {
+  background-image: radial-gradient(circle at 32% 32%, rgba(255, 255, 255, 0.55), rgba(254, 185, 90, 0.12) 46%, rgba(48, 143, 216, 0.08) 72%, transparent 78%);
+}
+
+#home .home-content:before,
+#home .home-content h1:before,
+#home .home-content .buttons:before,
+#home .home-content .buttons:after,
+#home .home-content .button.contact-btn:before {
+  animation-duration: 22s;
+}
+
+#home .home-content:after {
+  animation-duration: 3.2s;
+}
+
+#home .home-content .button.pph-btn:before {
+  animation-duration: 8s;
+}
+
+.navbar .navbar-menu .navbar-item,
+.navbar .languages-dorpdown .button,
+.button {
+  transition: color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.button:focus-visible,
+.navbar-burger:focus-visible,
+.navbar-item:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.dropdown-item:focus-visible {
+  outline: 2px solid #16324f;
+  outline-offset: 3px;
+}
+
+#home .home-content .button.pph-btn,
+aside .about-me .button-container .button,
+form .field .button,
+.error-404 .page-footer .buttons .home-button {
+  box-shadow: 0 8px 18px rgba(48, 143, 216, 0.22);
+}
+
+aside .about-me .avater img {
+  box-shadow: 0 12px 28px rgba(35, 35, 35, 0.16);
+}
+
+aside .social-media .social-media-links .social-media-link a .icon {
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+#portfolio .portfolio-items .portfolio-item,
+#offers .offers-items .offer-item {
+  box-shadow: 0 14px 34px rgba(35, 51, 71, 0.08);
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+#portfolio .portfolio-items .portfolio-item .card-header {
+  overflow: hidden;
+}
+
+#portfolio .portfolio-items .portfolio-item .card-header img {
+  transition: transform 0.5s ease;
+}
+
+#portfolio pre {
+  background-color: #f6f8fb;
+  box-shadow: inset 0 0 0 1px rgba(48, 143, 216, 0.14);
+}
+
+form .field .control .input,
+form .field .control .textarea {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+form .field .control .input:focus,
+form .field .control .textarea:focus {
+  box-shadow: 0 0 0 3px rgba(48, 143, 216, 0.16);
+}
+
+#skills .skills-container .skill-item {
+  transition: transform 0.3s ease;
+}
+
+::selection {
+  background: rgba(48, 143, 216, 0.2);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  aside .social-media .social-media-links .social-media-link a:hover .icon {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  #portfolio .portfolio-items .portfolio-item:hover,
+  #offers .offers-items .offer-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(48, 143, 216, 0.14);
+  }
+
+  #portfolio .portfolio-items .portfolio-item:hover .card-header img {
+    transform: scale(1.03);
+  }
+
+  #skills .skills-container .skill-item:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hero-depth {
+    display: none;
+  }
+
+  #home .home-content:before,
+  #home .home-content:after,
+  #home .home-content h1:before,
+  #home .home-content .buttons:before,
+  #home .home-content .buttons:after,
+  #home .home-content .button.pph-btn:before,
+  #home .home-content .button.contact-btn:before,
+  section,
+  .loader-page.loaded,
+  .navbar-menu.is-active,
+  #portfolio .portfolio-items .portfolio-item,
+  #portfolio .portfolio-items .portfolio-item .card-header img,
+  #skills .skills-container .skill-item,
+  aside .social-media .social-media-links .social-media-link a .icon {
+    animation: none;
+    transition: none;
+  }
+}
