@@ -94,32 +94,5 @@
         "bio": "Backend engineer with five years of product experience. I build Django and PostgreSQL APIs with strict access control, explicit transactions and tests for failure paths. I also ship React, TypeScript and C# product software.",
         "contact-heading": "Keep in touch",
         "download-resume-btn": "Download my resume"
-    },
-    "ui": {
-        "skip": "Skip to content",
-        "menu": "Menu",
-        "selected": "Selected work",
-        "allWork": "All projects",
-        "storyLabel": "How the work is built",
-        "story1Title": "A boundary first",
-        "story1Body": "Each organisation, user and record has an explicit edge. Authorization is checked on the action, not drawn as a menu item and hoped for.",
-        "story2Title": "A write finishes, or it rolls back",
-        "story2Body": "Handlers use an explicit database transaction, so a failed step does not leave a partial write.",
-        "story3Title": "Proof, not a slogan",
-        "story3Body": "Tests cover permissions, tenant isolation and failure paths. GreenProof is built the same way: evidence, an append-only ledger, and an audit recorded before any public launch.",
-        "focusTitle": "Current focus",
-        "focusBody": "Secure API design, authorization, data isolation and tests that cover failure paths.",
-        "rangeTitle": "Engineering range",
-        "rangeBody": "React, TypeScript and API integration. C# desktop software, encrypted serial communication, MQTT and IoT workflows.",
-        "eduTitle": "Education",
-        "eduBody": "Zanjan University, 2017–2022. Mobile commerce, computer vision, LSTM forecasting and a MERN auction marketplace.",
-        "offersBody": "I do not publish fixed packages. I am open to senior backend roles and selected contract work.",
-        "reviewsBody": "I do not publish client quotations on this site. References are available on request.",
-        "linkedin": "LinkedIn",
-        "loading": "Loading résumé",
-        "resumeMissing": "The résumé could not be loaded.",
-        "visit": "Visit",
-        "sending": "Sending",
-        "company": "Leave this field empty"
     }
 }
