@@ -1,63 +1,135 @@
-University Portfolio        [2017-2022]
-    - Implementation of commerce application [flutter - dart - firebase]
-    - Recognition of street signs using the YOLO algorithm
-    - Market forecasting with artificial intelligence and LSTM algorithm
-    - Implementation of buying and selling with auction core system [MERN Application]
+Hossein Samadi
+Backend Engineer — Django, PostgreSQL, API Security
+hosseinsamadi22@gmail.com · linkedin.com/in/hosseinesamadi · github.com/aseknown
+
+Profile
+Backend engineer with five years of product experience in Python/Django and PostgreSQL. I design secure APIs, authorization and data isolation, and I write tests for failure paths, not only the happy path. I also work across React/TypeScript interfaces, C# desktop and device software, and data systems. Open to senior backend roles, remote or in Iran. Working hours: Iran Standard Time (UTC+3:30).
 
 
-Last three years i worked in nobka As Software Engineer        [2021 - now]
-NOBKA is holding that works on variety of Elec projects ... 
-   • VOIP SYSTEM: this project works on technology that allows you to make voice calls using a broadband Internet connection instead of a regular (or analog) phone line. that need admin panel to config.
+Technical skills
+    Backend: Python, Django, Django REST Framework, PostgreSQL, REST API design, CQRS
+    Security: Authentication, authorization (RBAC), SSO, policy and object-level permissions, data isolation, input validation
+    Frontend: React, TypeScript, Redux
+    Quality: Automated tests for permissions, tenant isolation and failure paths; GitHub Actions; GitLab CI
+    Delivery: Docker, Git, Linux, Cloudflare Pages and D1
+    Also: C# desktop and device software, SQL and NoSQL data systems
+
+
+Greenbank — Software Engineer, Backend (Python/Django)        [Jun 2026 — Present]
+Modular CRM for customer service, workforce management and business reporting. I own the API, tenant isolation and authorization.
+    - Built REST APIs with Python, Django and Django REST Framework, using CQRS-style handlers and explicit database transactions so a failed step does not leave a partial write.
+    - Implemented tenant isolation, onboarding and membership rules so each organisation can only access its own data.
+    - Integrated SSO and centralised role- and policy-based authorization across APIs and command handlers.
+    - Built private attachment upload and authenticated download with file validation and resource-level permissions.
+    - Delivered support metrics, SLA reporting and activity exports, and improved export processing for large date ranges.
+    - Added automated tests for permissions, tenant isolation and failure paths.
+    Stack: Python, Django, Django REST Framework, PostgreSQL
+
+
+Engineering at work
+Production repositories are not all public, so these entries describe the engineering scope rather than private implementation details.
+   • CRM Platform: modular CRM backend for customer service, workforce management and business reporting. Tenant isolation, SSO, private attachments, SLA reporting and optimised activity exports.
+   • Authentication & Authorization: access control that separates authentication from authorization, combining role permissions with policy and object-level checks.
+   • Kiosk Builder: kiosk-builder functionality and integration with backend services. Production implementation details remain private.
+   • AI Agents Orchestration: architecture for multi-agent orchestration on an existing backend, including task state, handoffs, graph-style execution and documentation boundaries.
+
+
+NOBKA — Software Engineer        [2021 — Jun 2026]
+Web interfaces, desktop software and device integrations for electronic products. Scope included administration UIs, a messenger extension and encrypted device communication.
+    - Built React and Redux device-administration interfaces with reusable components, complex forms and feature-based API integration.
+    - Developed a TypeScript and React messenger extension on Chrome Manifest V3, including backend validation when a user's key changes.
+    - Built a C# file manager for encrypted serial communication and byte-level file transfer between the device and Windows.
+    - Turned permission models and use cases into operational workflows for VoIP, LTE modem, attendance, smart-home and IoT/MQTT products.
+    Stack: JavaScript, TypeScript, React, Redux, C#
+
+   • VOIP SYSTEM: admin panel for a system that makes voice calls over a broadband connection instead of a regular phone line.
     - design UI of admin panel
     - implement admin dashboard using pure HTML, CSS and JS
 
-   • LTE MODEM: this project have verity of features that make this product specific
+   • LTE MODEM: product configuration surface with many device features
     - implement responsive admin dashboard using react redux and axios
-    - specific commons components like Radio, Multiselect, Input, Menu Button, loading and etc.
+    - specific common components like Radio, Multiselect, Input, Menu Button, loading and etc.
     - handle inputs using redux-form and hooks
-    - implement each page of project with their sub Pages
-    - write apiCalls of each feature in separate files to found and change easily
-    - define separate reducers to handle loading and other main process that will change.
+    - implement each page of project with their sub pages
+    - write apiCalls of each feature in separate files to find and change easily
+    - define separate reducers to handle loading and other main process that will change
     - using git to control project version
     - commenting on all components
 
-   • Messenger Chrome Extension: messenger application with end‑to‑end encryption
+   • Messenger Chrome Extension: messenger application with end-to-end encryption
     - design UI and UX of messenger application
     - implement frontend of messenger using typescript react and chrome extension Manifest V3
     - works on SDK that validate users key changings and other actions using backend apis
 
    • AR: research on AR usage on web
-    - try some marketing ideas that works on all devices using ARJS that shows video with control on specific target
-    - using Vuforia and unity to implement multi target android app on specific scene
+    - try some marketing ideas that work on devices using AR.js that shows video with control on a specific target
+    - using Vuforia and unity to implement multi target android app on a specific scene
     - make product objects with .glb formats
 
-   • FileManager: write fully functional app that communicate with encrypted serialPort
+   • FileManager: desktop app that communicates with an encrypted serial port
     - help to design commands like copy, encrypt, delete and etc. in VHDL development
-    - parse serial ports output text to show dirs and files using C#
-    - works with bytes to read files (to create in windows) and writes files (on device) using serial port instance.
-    - implements specific features like files compression , key Burning and etc.
-    - find out use case of application and design UX.
-    - implement user-friendly UI with all hotkeys that needed to be complete file manager
+    - parse serial port output text to show dirs and files using C#
+    - work with bytes to read files (to create in windows) and write files (on device) using a serial port instance
+    - implement specific features like file compression, key burning and etc.
+    - find out use cases of the application and design UX
+    - implement a user-friendly UI with the hotkeys needed for a complete file manager
 
-   • SPARK: is product that manage parking lots of organization or departments using MQTT
-    - categorizing user privileges and extracting each users usecases
-    - using Microsoft Visio to design app lifecycle diagram
-    - design UX depends on each user permission
+   • SPARK: parking-lot management for organizations or departments using MQTT
+    - categorizing user privileges and extracting each user's use cases
+    - using Microsoft Visio to design the app lifecycle diagram
+    - design UX depending on each user permission
 
-   • smart.nobka : smart home shop to sell iot devices of nobka holding
+   • smart.nobka: smart home shop for IoT devices of NOBKA        https://smart.nobka.ir/
     - design UX and UI of website
-    - implement responsive eCommerce website - design product with collect specs and design attractive image template
-    - social media and marketplaces branding planning
-    - ads campaign planning with design attractive gif banners and implementing action base landing page
-    - implement SEO on  each page using google valid product schemas
-    - enables all SEO tools of Google on website
-    - record and edit unboxing products videos
-    - using web AR to marketing products with detecting target image on web and show unbox video on real world
+    - implement a responsive eCommerce website, collect product specs and design image templates
+    - social media and marketplace branding planning
+    - ads campaign planning with gif banners and an action-based landing page
+    - implement SEO on each page using valid Google product schemas
+    - enable Google SEO tools on the website
+    - record and edit product unboxing videos
+    - use web AR to market products by detecting a target image and showing the unbox video
 
-   • titime:is attendance system with cross platform application that  verify employers Prescence and absence using Realtime location.
-    - design SEO base GUI of introduction site
-    - implement responsive customize site using WordPress
-    - write scenario and record tutorial video for user and admin panel separately
-    - extract app features and design site banners with personalized SVG vectors for each feature
-    - design superguide catalog banner and flayers for APPEX2024(specialized exhibition of application was held in Tehran).
-    - enables all SEO tools of Google on website
+   • titime: attendance system with a cross-platform application that verifies presence using realtime location        https://titime.ir/
+    - design an SEO-based GUI for the introduction site
+    - implement a responsive custom site using WordPress
+    - write the scenario and record tutorial videos for the user and admin panels
+    - extract app features and design site banners with SVG vectors for each feature
+    - design the superguide catalog, banners and flyers for APPEX 2024 (application exhibition in Tehran)
+    - enable Google SEO tools on the website
+
+
+Independent projects
+   • GreenProof — verified nature-impact platform (in development, pre-launch)        https://aseknown.github.io/#greenproof
+    Founder and lead engineer. I design the backend, the data model and the verification rules.
+    Contributors submit evidence of planting and follow-up care, reviewers approve it under defined rules, and companies receive reports of what was funded, how it was checked and what the limits are.
+    - Evidence-first data model: contribution type, measured quantity and quality stay separate. A later survival check is a follow-up activity, not a second planted tree.
+    - Append-only points ledger: GreenProof Points are account-bound and non-transferable. Corrections are new entries with a reason.
+    - Security audit of my own codebase: authorization, payment flow and certificate integrity, with findings and a remediation plan recorded before any public launch.
+    - Chose a points-only model over a service-only model and a token model, with measurable stop conditions. Prepared a counsel-review package for a pilot in Belgium and the Netherlands.
+    Stack: TypeScript, NestJS, PostgreSQL, Prisma, Next.js, Docker
+    Pre-launch. Not accepting payments.
+
+   • UnknownShop — Telegram Marketplace        https://telegram-order-shop.pages.dev/
+    Independent marketplace for discovering shops and products, with a Telegram Mini App, API and D1-backed order workflow.
+    Telegram: https://t.me/aseknownbot?start=_tgr_oEYKXkEyZmNk
+
+   • PQC JWT Starter        https://github.com/hosseinsam/pqc-jwt-starter
+    JWT authentication starter exploring post-quantum cryptography concepts.
+    Stack: TypeScript, JWT, Cryptography
+
+   • Successo        https://successomag.ir/
+    Motivation and personal-growth platform delivered as an independent web application.
+
+
+Freelance projects
+Client websites. Employer-owned products are listed under NOBKA.
+   • Online diet website        https://drmostafavidiet.ir/
+   • Auto parts store        https://autozafar.ir/
+
+
+University portfolio        [2017-2022]
+Zanjan University.
+    - Implementation of a commerce application [Flutter, Dart, Firebase]
+    - Recognition of street signs using the YOLO algorithm
+    - Market forecasting with artificial intelligence and an LSTM model
+    - Implementation of buying and selling with an auction core [MERN application]
